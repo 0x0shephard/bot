@@ -1,4 +1,4 @@
-# GPU Price Index Results - Sun Nov 29 13:45:27 UTC 2026
+# GPU Price Index Results - Sun Nov 29 22:52:36 UTC 2026
 
 ## Pipeline Status
 - Scrapers: ✅ Completed
@@ -11,7 +11,7 @@
 ## Latest Index Prices
 ```
 Total_Weight_Percent,Total_Weighted_Price,Full_Index_Price,Hyperscalers_Only_Price,Non_Hyperscalers_Only_Price,Hyperscaler_Weight,Non_Hyperscaler_Weight,Calculation_Date
-79.14999999999998,294.07234800000003,3.715380265319016,4.067294779270633,3.0375707948243993,52.1,27.05,2026-11-29 13:43:02
+79.1535,293.9407970000001,3.713554005824128,4.067294779270633,3.032315190271129,52.1,27.0535,2026-11-29 22:50:06
 ```
 
 ## Generated Files
