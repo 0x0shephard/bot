@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01 02:58:51",
+  "timestamp": "2026-12-01 23:00:56",
   "providers": {
     "HyperStack": {
       "H100 SXM": "$3.84",
@@ -44,8 +44,9 @@
     },
     "Vast.ai": {
       "H100 NVL (API)": "$2.47/hr",
-      "H200 NVL (API)": "$3.27/hr",
-      "H100 SXM (API)": "$3.47/hr"
+      "H200 NVL (API)": "$3.47/hr",
+      "H200 (API)": "$1.71/hr",
+      "H100 SXM (API)": "$6.94/hr"
     },
     "Latitude.sh": {
       "H100 (Standard)": "$1.68/hr",
@@ -59,7 +60,7 @@
       "H100 (ND96isr - 8x GPUs)": "$6.04/hr"
     },
     "RunPod": {
-      "H100 SXM": "USD 2.89/hr",
+      "H100 SXM": "USD 8.99/hr",
       "H100 PCIe": "USD 2.89/hr"
     },
     "Atlantic.net": {
@@ -68,7 +69,7 @@
   },
   "summary": {
     "total_providers": 12,
-    "total_h100_variants": 40,
+    "total_h100_variants": 41,
     "providers_with_data": [
       "HyperStack",
       "Atlantic.Net",
@@ -90,6 +91,6 @@
       "variant": "H100",
       "price": "$25.0/hr"
     },
-    "last_updated": "2026-12-01T02:59:10.090073"
+    "last_updated": "2026-12-01T23:01:31.539967"
   }
 }
