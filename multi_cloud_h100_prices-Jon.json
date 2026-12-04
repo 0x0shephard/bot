@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02 21:55:54",
+  "timestamp": "2026-12-04 01:22:41",
   "providers": {
     "HyperStack": {
       "H100 SXM": "$3.84",
@@ -112,6 +112,9 @@
     "Seeweb": {
       "H100 SXM (80GB)": "\u20ac2.35"
     },
+    "TensorDock": {
+      "H100 SXM5": "$2.25"
+    },
     "AtlasCloud": {
       "H100 GPU Instance": "$3.50"
     },
@@ -137,8 +140,8 @@
     }
   },
   "summary": {
-    "total_providers": 30,
-    "total_h100_variants": 74,
+    "total_providers": 31,
+    "total_h100_variants": 75,
     "providers_with_data": [
       "HyperStack",
       "Atlantic.Net",
@@ -164,6 +167,7 @@
       "Modal",
       "E2E Networks",
       "Seeweb",
+      "TensorDock",
       "AtlasCloud",
       "Crusoe",
       "Leaseweb",
@@ -225,6 +229,7 @@
         "Baseten: H100 MIG (40GB VRAM)",
         "Fal.AI: H100",
         "Modal: H100",
+        "TensorDock: H100 SXM5",
         "AtlasCloud: H100 GPU Instance",
         "Crusoe: H100 80GB SXM (On-Demand)",
         "Crusoe: H100 80GB SXM (6-month reserved)",
