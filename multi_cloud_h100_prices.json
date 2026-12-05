@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04 23:28:33",
+  "timestamp": "2026-12-05 08:16:53",
   "providers": {
     "HyperStack": {
       "H100 SXM": "$3.84",
@@ -43,7 +43,7 @@
       "Error": "Unable to fetch live pricing from Google Cloud"
     },
     "Vast.ai": {
-      "H100 NVL (API)": "$2.00/hr"
+      "H100 SXM (API)": "$6.94/hr"
     },
     "Latitude.sh": {
       "H100 (Standard)": "$1.68/hr",
@@ -88,6 +88,6 @@
       "variant": "H100",
       "price": "$25.0/hr"
     },
-    "last_updated": "2026-12-04T23:28:59.666319"
+    "last_updated": "2026-12-05T08:17:47.204463"
   }
 }
