@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05 08:16:53",
+  "timestamp": "2026-12-05 17:26:18",
   "providers": {
     "HyperStack": {
       "H100 SXM": "$3.84",
@@ -25,9 +25,7 @@
       "H100 PCI (8x GPUs) Discounted": "$15.92"
     },
     "GPU-Mart": {
-      "H100 (Monthly)": "$2.92/hr",
-      "H100 Dedicated Server": "$2.92/hr",
-      "H100 Plan": "$2.92/hr"
+      "H100 Dedicated Server (Hourly)": "$4.16/hr"
     },
     "JarvisLabs": {
       "H100": "$25.0/hr",
@@ -43,6 +41,7 @@
       "Error": "Unable to fetch live pricing from Google Cloud"
     },
     "Vast.ai": {
+      "H100 NVL (API)": "$2.47/hr",
       "H100 SXM (API)": "$6.94/hr"
     },
     "Latitude.sh": {
@@ -66,7 +65,7 @@
   },
   "summary": {
     "total_providers": 12,
-    "total_h100_variants": 38,
+    "total_h100_variants": 37,
     "providers_with_data": [
       "HyperStack",
       "Atlantic.Net",
@@ -88,6 +87,6 @@
       "variant": "H100",
       "price": "$25.0/hr"
     },
-    "last_updated": "2026-12-05T08:17:47.204463"
+    "last_updated": "2026-12-05T17:26:47.472787"
   }
 }
