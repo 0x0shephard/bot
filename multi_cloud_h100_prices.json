@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08 02:30:15",
+  "timestamp": "2026-12-08 15:49:42",
   "providers": {
     "HyperStack": {
       "H100 SXM": "$3.84",
@@ -44,9 +44,7 @@
       "H100 NVL (API)": "$2.00/hr"
     },
     "Latitude.sh": {
-      "H100 (Standard)": "$1.68/hr",
-      "H100 (1x GPU)": "$1.68/hr",
-      "H100 (Accelerate Small - 1x GPU)": "$1.68/hr"
+      "Error": "Unable to fetch live pricing from Latitude.sh"
     },
     "Amazon Web Services": {
       "H100 (AWS P5)": "$6.88/hr"
@@ -64,7 +62,7 @@
   },
   "summary": {
     "total_providers": 12,
-    "total_h100_variants": 36,
+    "total_h100_variants": 34,
     "providers_with_data": [
       "HyperStack",
       "Atlantic.Net",
@@ -86,6 +84,6 @@
       "variant": "H100",
       "price": "$25.0/hr"
     },
-    "last_updated": "2026-12-08T02:30:37.890751"
+    "last_updated": "2026-12-08T15:50:07.083731"
   }
 }
