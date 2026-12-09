@@ -1,45 +1,5 @@
 [
   {
-    "timestamp": "2026-10-15T13:43:13.553688+00:00",
-    "network": "sepolia",
-    "contract_type": "CuOracle",
-    "cu_oracle": "0x97f557594bA32e51c0eA215B1886111F24E957af",
-    "updater_address": "0xCc624fFA5df1F3F4b30aa8abd30186a86254F406",
-    "commit_txs": [
-      "ea6b78b92aa9a372b61103227bb3c4c23f6f4be771b6b377e6ce0cfbf08bc20a",
-      "80bc487ef270654b0aacf4e35beb6c64d98ebfb600908a5be2dac953ac48144f",
-      "17a46498edea9835b0b577f8a83ce23cc8a8120903770333e798c2431836ff08"
-    ],
-    "reveal_txs": [
-      "5dcba31c31bc295c79650f453eadfddcecfb09997fbad4f2820344f4c4c49b18",
-      "51d9fdb7eadc1ac10f465dc21e53b0507b25be1b4820162ae58ec6fb5fd96136",
-      "8984c65c71b98e51d301749c1a28a5e190de92b8f89fb2b15c342717bea3e2f9"
-    ],
-    "updates": [
-      {
-        "asset_name": "AWS_H100_HOURLY",
-        "market": "AWS-H100-PERP",
-        "asset_id": "0x33474ec291744718e5d36573b65c7b5cbf85740c766ba61ff1fdf324408de00c",
-        "price_usd": 3.8528,
-        "price_scaled": 3852800000000000000
-      },
-      {
-        "asset_name": "AZURE_H100_HOURLY",
-        "market": "AZURE-H100-PERP",
-        "asset_id": "0xe73f2cbece22cd622973b57c976d23b4d197f34245b506aad9296988be8312ed",
-        "price_usd": 2.114,
-        "price_scaled": 2114000000000000000
-      },
-      {
-        "asset_name": "GCP_H100_HOURLY",
-        "market": "GCP-H100-PERP",
-        "asset_id": "0x59af16e64573d8c27d6eb69ab1f1672f1826f2ea1bfd32b037ed2686dc8c3e4b",
-        "price_usd": 2.2587,
-        "price_scaled": 2258700000000000000
-      }
-    ]
-  },
-  {
     "timestamp": "2026-10-15T20:04:13.965426+00:00",
     "network": "sepolia",
     "contract_type": "CuOracle",
@@ -3558,6 +3518,37 @@
     "reveal_txs": [
       "b632e40656ade95783bbc27d38acf6ad32114b7765114507ccad14898a62ac0d",
       "a47037981f878da93e36a047afa62048830a6163b4ee5bda67f2d4e215c0e901"
+    ],
+    "updates": [
+      {
+        "asset_name": "AWS_H100_HOURLY",
+        "market": "AWS-H100-PERP",
+        "asset_id": "0x33474ec291744718e5d36573b65c7b5cbf85740c766ba61ff1fdf324408de00c",
+        "price_usd": 3.8528,
+        "price_scaled": 3852800000000000000
+      },
+      {
+        "asset_name": "AZURE_H100_HOURLY",
+        "market": "AZURE-H100-PERP",
+        "asset_id": "0xe73f2cbece22cd622973b57c976d23b4d197f34245b506aad9296988be8312ed",
+        "price_usd": 2.114,
+        "price_scaled": 2114000000000000000
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-09T02:07:02.610914+00:00",
+    "network": "sepolia",
+    "contract_type": "CuOracle",
+    "cu_oracle": "0x97f557594bA32e51c0eA215B1886111F24E957af",
+    "updater_address": "0xCc624fFA5df1F3F4b30aa8abd30186a86254F406",
+    "commit_txs": [
+      "61909a5fc5765044390c43ff9193d2061753e5b18498cc635a6e368e38076f39",
+      "63438ffeaf6e879ac9f71600b776be60af14b5c6a0e1ce5fa678ff96bc34ab76"
+    ],
+    "reveal_txs": [
+      "2f5cef2a02970b9941ecec3fede1c6552c30d4280c7f9811e1d941b7f15f5c07",
+      "8d65b80f33fbb1fdd1579fe3cc8f190849c0c34b6316f1f984fe940c5fce60b9"
     ],
     "updates": [
       {
